@@ -5,27 +5,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        .container{
+            background-color: aquamarine;
+            width: 400px;
+            height: 400px;
+        }
+    </style>
 </head>
 
 <body>
     <div class="container">
-        <form>
-            <h1>Enter na plataforma</h1>
-            <div class="input-container">
-                <input placeholder="Email" type="email" required>
-                <img width="20" height="20" />
+        </form>
+        <h2>Criar uma nova conta</h2>
+        <div class="container-input">
+            <input type="name" placeholder="First name">
+        </div>
+        <div class="container-input">
+            <input type="name" placeholder="Last name">
+        </div>
+        <div class="container-input">
+            <input type="email" placeholder="Celular ou email">
+        </div>
+        <div class="container-input">
+            <input type="password" placeholder="Nova senha">
+        </div>
+        <div class="container-input">
+            <input type="text" placeholder="Phone number">
+        </div>
+        <div class="div-button">
+            <button>Criar conta</button>
+        </div>
 
-            </div>
-            <div class="input-container">
-                <input placeholder="Senha" type="password" required>
-                <img width="20" height="20" src="" alt="lock--v1" />
-                <a href="#">Esqueci a minha Senha</a>
-            </div>
 
-            <button class="submit-button" type="submit">Entrar</button>
-            <div class="register-link">
-                <p>Não está cadastrado?<a href="#">Cadastrar</a></p>
-            </div>
         </form>
     </div>
 </body>
